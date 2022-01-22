@@ -3,4 +3,4 @@
 Color API for Spigot/BungeeCord
 
 * [Setup](https://github.com/nitkanikita21/AdvancedColorAPI/wiki/Setup)
-* API
+* [API](https://github.com/nitkanikita21/AdvancedColorAPI/wiki/API)
